@@ -1,7 +1,0 @@
-__pycache__/
-.env
-*.bin
-*.pt
-*.safetensors
-*.raw.wav
-generated_speech.wav
