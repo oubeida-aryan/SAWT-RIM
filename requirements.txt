@@ -1,0 +1,7 @@
+omnivoice[lora] @ git+https://github.com/k2-fsa/OmniVoice.git@4d5ed0f0621507e8aebd4560bde316549e85c553
+transformers==5.22.1
+peft==0.21.2
+accelerate==1.15.0
+huggingface_hub==1.33.0
+soundfile==0.14.0
+numpy==2.4.6

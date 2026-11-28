@@ -1,0 +1,16 @@
+{
+  "settings": {
+    "base": "k2-fsa/OmniVoice",
+    "source": "mauriai",
+    "dataset": "MauriAI-lab/hassaniya-read-speech-v1",
+    "tokenizer": "bosonai/higgs-audio-v2-tokenizer",
+    "max_clips": 420,
+    "max_seconds": 18,
+    "min_seconds": 4,
+    "speaker_filter": "",
+    "seed": 42
+  },
+  "base_revision": "3fc979d1cd72492cd679c5ac2611e0d7ac047ba1",
+  "tokenizer_revision": "815a03f1b57dcb5ae918db415f22cd0c8a6f0f54",
+  "dataset_revision": "4f2b76a43db5b71a047cf22512f0d234af02c83a"
+}

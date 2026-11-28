@@ -1,0 +1,14 @@
+{
+  "python": "3.13.16 (main, Oct  1 2026, 15:40:24) [GCC 13.3.0]",
+  "packages": {
+    "torch": "2.14.1+cu130",
+    "torchaudio": "2.11.0+cu130",
+    "transformers": "5.22.1",
+    "peft": "0.21.2",
+    "accelerate": "1.15.0",
+    "huggingface_hub": "1.33.0",
+    "soundfile": "0.14.0",
+    "numpy": "2.4.6"
+  },
+  "upstream_commit": "4d5ed0f0621507e8aebd4560bde316549e85c553"
+}
